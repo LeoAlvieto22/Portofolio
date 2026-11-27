@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7a28"/><stop offset=".55" stop-color="#c83223"/><stop offset="1" stop-color="#37151a"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#0b0d0d"/><rect x="30" y="30" width="1140" height="570" rx="36" fill="url(#g)"/>
+<circle cx="1010" cy="160" r="220" fill="none" stroke="#fff" stroke-opacity=".18"/><circle cx="1010" cy="160" r="275" fill="none" stroke="#fff" stroke-opacity=".1"/>
+<text x="90" y="135" fill="#fff" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">LEO ALVIETO ANDREARDO</text>
+<text x="90" y="325" fill="#fff" font-family="Arial,sans-serif" font-size="112" font-weight="700" letter-spacing="-8">IT SUPPORT.</text>
+<text x="95" y="395" fill="#ffe2c5" font-family="Arial,sans-serif" font-size="27">Technical Support · Helpdesk · IT Operations</text>
+<text x="95" y="530" fill="#fff" fill-opacity=".68" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">GRESIK, EAST JAVA · INDONESIA</text>
+</svg>
